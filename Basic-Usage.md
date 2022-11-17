@@ -64,4 +64,4 @@ sudo python3 g-manager.py device-data.json DEVICE
 
 Next let's go over some other options.
 
-[Command Line Arguments](Command-Line-Arguments.md)
+[Command Line Arguments](Command-Line-Arguments)

@@ -59,4 +59,4 @@ python3 -m pip install toml==0.10.2
 
 Now you're ready to start using G Manager!
 
-[Basic Usage](Basic-Usage.md)
+[Basic Usage](Basic-Usage)
