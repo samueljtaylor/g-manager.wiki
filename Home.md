@@ -1,4 +1,4 @@
 Welcome to the G Manager Wiki
 
 
-[Getting Started](Getting-Started)
+[Getting Started](01-Getting-Started)
